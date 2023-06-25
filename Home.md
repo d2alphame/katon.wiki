@@ -1,9 +1,20 @@
 Welcome to the katon wiki!
 
-Prefix with 2 dollars signs to substitute environment variables.
+To substitute environment variables:
 ```
-$$ENV_VARIABLE
+$env.VARIABLE_NAME
 ```
+Example:
+```
+Your home directory is $env.HOME, and your path variable is $env.PATH.
+```
+To include a file use `%include`. E.g:
+```
+%include "values.config"
+%include "/path/to/file"
+``` 
+Note that files to include can also be specified on the command line. 
+
 Use a single dollar sign to substitute a single variable
 ```
 $normal_var
