@@ -1,5 +1,7 @@
 # Welcome to the katon wiki!
 
+Katon makes a distinction between source files and template files. Source files are simply text files
+
 ## To substitute environment variables:
 ```
 $env.VARIABLE_NAME
@@ -41,3 +43,5 @@ Sources of variable values and how to substitute them are:
 + `$env.variable_name`: Get a value from environment variable
 + `$local.variable_name`: Get a value from the local file
 + `$cmd.variable_name`: Get a value from command line options. Use multiple `-v` or `--var` to pass in variables from the command line
+
+`$wrap (./path/to/file){... =}` Wraps a section of text with the content of another file. In the other file, use $body to refer to the content of the thing being wrapped.
