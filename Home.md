@@ -34,3 +34,10 @@ Use dollar sign with braces to call Perl code
 ${ localtime() }
 ```
 
+Use `$local.variable_name` to substitute a value from the current file.
+
+### Summary
+Sources of variable values and how to substitute them are:
++ `$env.variable_name`: Get a value from environment variable
++ `$local.variable_name`: Get a value from the local file
++ `$cmd.variable_name`: Get a value from command line options. Use multiple `-v` or `--var` to pass in variables from the command line
