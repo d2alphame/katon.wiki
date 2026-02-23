@@ -1,6 +1,11 @@
 # Welcome to the katon wiki!
 
-Katon makes a distinction between source files and template files. Source files are simply text files
+Katon makes a distinction between source files and template files. Source files are simply text files.
+
+Variable names in katon have the same rules as they do in perl. That is, they are made up of any combination of letters (upper case and lower case), numbers, and underscores and must not begin with a number. In regex form, that means variable names must match
+```
+[a-zA-Z_][a-zA-Z0-9_]*
+```
 
 ## To substitute environment variables:
 ```
