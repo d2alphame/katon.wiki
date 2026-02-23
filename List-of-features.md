@@ -27,3 +27,15 @@ $macro some_macro {
   # This macro doesn't take any parameters
 }
 ```
+***$import***  
+Creates a namespace and imports variables from an external file into the namespace. It also has a single-line form and block form. The block form makes it easier import do multiple imports. The following is an example of single-line import: 
+```
+$import nsp /path/to/file
+```
+Here's an example of the block form:
+```
+$import {
+  some_namespace ./afile
+  nsp2 another_file
+}
+```
