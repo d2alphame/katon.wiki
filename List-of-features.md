@@ -1,5 +1,5 @@
 ***$let***  
-Used for assigning a variable. This has 2 forms - single-line and block forms.  
+Used for assigning to variables. This has 2 forms - single-line and block forms.  
 This is an example in single-line form
 ```
 $let some_var = This is the value of this variable
@@ -13,7 +13,8 @@ $let {
 }
 
 ```
-Use `$local.variable_name` to access variables assigned with `$let`.  
+Use `$local.variable_name` to access variables assigned with `$let`.  In the above examples, the variables are accessed with `$local.some_var`, `$local.var1`, `$local.var2`, and `$local.var3`
+
 ***$macro***  
 Macros are like functions. They are created with a name and arity. Here's an example
 of defining a macro.
@@ -28,6 +29,8 @@ $macro some_macro {
   # This macro doesn't take any parameters
 }
 ```
+Use `$local.macroname()` to access the macro. Note the parentheses. If the macro takes parameters, pass them in parentheses. The parentheses should be empty if the macro doesn't take parameters.
+
 ***$import***  
 Creates a namespace and imports variables from an external file into the namespace. It also has a single-line form and block form. The block form makes it easier import do multiple imports. The following is an example of single-line import: 
 ```
