@@ -1,4 +1,4 @@
-*$let*  
+***$let***  
 Used for assigning a variable. This has 2 forms - single-line and block forms.  
 This is an example in single-line form
 ```
@@ -13,7 +13,7 @@ $let {
 }
 
 ```
-*$macro*
+***$macro***  
 Macros are like functions. They are created with a name and arity. Here's an example
 of defining a macro.
 ```
