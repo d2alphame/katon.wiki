@@ -13,6 +13,7 @@ $let {
 }
 
 ```
+Use `$local.variable_name` to access variables assigned with `$let`.
 ***$macro***  
 Macros are like functions. They are created with a name and arity. Here's an example
 of defining a macro.
