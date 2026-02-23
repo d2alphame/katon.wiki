@@ -29,6 +29,7 @@ $macro some_macro {
   # This macro doesn't take any parameters
 }
 ```
+Access the macro's parameters with `$1`, `$2`, `$3` ... `$9`.
 Use `$local.macroname()` to access the macro. Note the parentheses. If the macro takes parameters, pass them in parentheses. The parentheses should be empty if the macro doesn't take parameters.
 
 ***$import***  
@@ -43,3 +44,4 @@ $import {
   nsp2 another_file
 }
 ```
+Use `$use` to access imported variables. For example `$use.nsp.some_variable`. This is a variable that has been imported into the `nsp` namespace from `/path/to/file` in the example above. The others are `$use.some_namespace.another_variable` and `$use.nsp2.YetAnotherVar`. 
