@@ -29,3 +29,13 @@ The macro accesses its parameters with `$1`, `$2`, `$3`, ... `$9`. Call the macr
 ```
 The first 3 are spelled $local.macro(one, two, three)
 ```
+
+## ***$env***
+Use `$env` to substitute environment variables. Only environment variables prefixed with 'KT_' will be accessible in katon. Access the variable by its name without the 'KT_' prefix. Any environment variables not prefixed with 'KT_' will not be accessible. For example, set the following environment variable (however it's done in your environment)
+```
+export KT_GREETING=Hello
+```
+Then substitute it like this:
+```
+$env.GREETING world!
+```
