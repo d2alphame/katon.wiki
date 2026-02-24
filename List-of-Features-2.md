@@ -53,3 +53,17 @@ Multiple `--var-file` can also be passed. These files would contain variable-val
 ```
 katon --var-file /path/to/a/file --var-file /path/to/another/file --var-file ./yet_another_file
 ```
+
+## ***$use***
+This is used to substitute variables and macros that have been imported from another file. When variables are imported, they an available in a given namespace and can be accessed with `$use`. Suppose we import variables from a file into a namespace:
+```
+$import some_nsp /path/to/file/with/variables.var
+```
+Now we can substitute the variables that have been imported:
+```
+I've got some variable: $use.some_nsp.a_variable from a different file
+```
+Or expand macros that were imported
+```
+Expanding a macro $use.some_nsp.some_macro(param)
+```
