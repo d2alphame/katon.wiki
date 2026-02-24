@@ -39,3 +39,13 @@ Then substitute it like this:
 ```
 $env.GREETING world!
 ```
+
+## ***$var***
+Use `$var` to substitute variables that were passed in via the command line. Multiple `--var` (or `-v`) options can be passed in via the command line. Call `katon` this way:
+```
+katon --var "greeting=Hello" --var "salutation=Mr." -v "person=Deji"
+```
+Substitute like this:
+```
+$var.greeting, $var.salutation $var.person
+```
