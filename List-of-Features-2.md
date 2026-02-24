@@ -49,3 +49,7 @@ Substitute like this:
 ```
 $var.greeting, $var.salutation $var.person
 ```
+Multiple `--var-file` can also be passed. These files would contain variable-value assignments in Derml single line assignment format. The variables in these files can also be accessed with `$var`. Pass in the variables file as in the example below:
+```
+katon --var-file /path/to/a/file --var-file /path/to/another/file --var-file ./yet_another_file
+```
