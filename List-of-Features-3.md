@@ -61,3 +61,20 @@ then the output would be
 From file A
 From file B
 ```
+It should be noted that macros can also be included.
+
+## **$repeat**
+Repeats text a given number of times.
+```
+$repeat(3){ Hip, hip, hoorah! }
+```
+That results in
+```
+Hip, hip, hoorah! Hip, hip, hoorah! Hip, hip, hoorah! 
+```
+The current iteration can be referenced with `$n`
+```
+<ul>
+$repeat(3){ <li> item $n of 3 </li> }
+</ul>
+```
